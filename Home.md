@@ -10,4 +10,4 @@ Interne linken naar contactpagina
 
 [[Contact]]
 
-[[klik hier |[Contact#Socials]]
+[[klik hier |[Contact#Socials]]]
